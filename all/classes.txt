@@ -1,0 +1,5 @@
+paper
+plastic
+metal
+paper container
+plastic PET
